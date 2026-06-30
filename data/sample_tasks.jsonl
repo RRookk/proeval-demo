@@ -1,0 +1,3 @@
+{"id": "math-1", "category": "arithmetic", "prompt": "What is 2 + 2?", "expected_answer": "4"}
+{"id": "knowledge-1", "category": "knowledge", "prompt": "What city is the capital of France?", "expected_answer": "Paris"}
+{"id": "code-1", "category": "python", "prompt": "What boolean does bool([]) return in Python?", "expected_answer": "False"}
